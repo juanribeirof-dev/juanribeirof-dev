@@ -7,7 +7,7 @@ Estudante de **Sistemas de Informação** (3º período) com foco em **Desenvolv
 ### Tecnologias e Ferramentas
 * **Linguagens:** Java, C++, SQL
 * **Banco de Dados:** MySQL
-* **Controle de Versão:** Git, GitHub
+* **Controle de Versão:** GitHub
 * **Conceitos:** Programação Orientada a Objetos (POO), Estruturas de Dados, APIs REST
 
 ---
